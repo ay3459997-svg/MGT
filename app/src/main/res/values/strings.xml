@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">MG TRAVELS</string>
+    <string name="tagline">Fleet, Bookings &amp; Business Accounting</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_bookings">Bookings</string>
+    <string name="nav_customers">Customers</string>
+    <string name="nav_fleet">Fleet</string>
+    <string name="nav_more">More</string>
+    <string name="currency_inr">₹</string>
+    <string name="date_format_label">DD/MM/YYYY</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "MG TRAVELS",
+  "description": "All-in-one car rental, taxi booking, fleet management, and business accounting app in INR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

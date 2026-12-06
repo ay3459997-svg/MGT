@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path name="shared_reports" path="reports/" />
+    <cache-path name="shared_receipts" path="receipts/" />
+    <cache-path name="shared_backups" path="backups/" />
+    <files-path name="app_documents" path="documents/" />
+</paths>
